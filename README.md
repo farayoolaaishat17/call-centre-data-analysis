@@ -91,6 +91,14 @@ One important takeaway was that evaluating customer service requires looking bey
 
 Overall, the analysis demonstrates how Excel can be used to transform raw call centre data into meaningful insights that support business decision-making.
 
+### Dashboard
+
+### Part 1
+![Call Centre Dashboard - Part 1](./callcentredashboard1.PNG)
+
+### Part 2
+
+![Call Centre Dashboard - Part 2](./callcentredashboard2.PNG)
 ---
 
 Tools: Microsoft Excel | Data Cleaning | PivotTables | Data Analysis | Data Visualisation
